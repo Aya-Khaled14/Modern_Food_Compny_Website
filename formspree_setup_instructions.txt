@@ -1,0 +1,82 @@
+=====================================================
+CONTACT FORM SETUP INSTRUCTIONS
+=====================================================
+
+Your contact form is now configured to send messages to:
+quality.modernfood@gmail.com
+
+And it will automatically reply to customers who fill out the form.
+
+To activate the form, follow these simple steps:
+
+STEP 1: Create a FREE Formspree Account
+----------------------------------------
+1. Go to: https://formspree.io/
+2. Click "Get Started" or "Sign Up"
+3. Create a free account using quality.modernfood@gmail.com
+   (or any email you prefer)
+
+STEP 2: Create a New Form
+--------------------------
+1. After logging in, click "+ New Form"
+2. Give it a name like "Modern Food Contact Form"
+3. Click "Create Form"
+
+STEP 3: Get Your Form ID
+-------------------------
+1. You'll see a form endpoint that looks like:
+   https://formspree.io/f/YOUR_FORM_ID
+   
+2. Copy the part after "/f/" (this is YOUR_FORM_ID)
+   Example: If you see https://formspree.io/f/xwpkgbyz
+   Then YOUR_FORM_ID is: xwpkgbyz
+
+STEP 4: Update Your Website
+----------------------------
+1. Open: index.html
+2. Find this line (around line 349):
+   <form class="contact-form" id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+   
+3. Replace YOUR_FORM_ID with the actual ID from Step 3
+   Example: action="https://formspree.io/f/xwpkgbyz"
+
+4. Save the file
+
+STEP 5: Configure Email Settings in Formspree
+----------------------------------------------
+1. In your Formspree dashboard, click on your form
+2. Go to "Settings" tab
+3. Under "Email" section:
+   - Set "Send submissions to": quality.modernfood@gmail.com
+   
+4. Enable "Reply-To" feature:
+   - This allows Formspree to automatically set the customer's email
+     as the reply-to address, so when you hit "Reply" in your email,
+     it goes directly to them
+
+STEP 6: Test Your Form
+-----------------------
+1. Open your website
+2. Fill out the contact form
+3. Click "Send Message"
+4. You should see a success message
+5. Check quality.modernfood@gmail.com for the email
+
+=====================================================
+FEATURES INCLUDED:
+=====================================================
+✓ Messages sent to your email (quality.modernfood@gmail.com)
+✓ Auto-reply capability (reply goes to customer's email)
+✓ Success/error messages shown on the website
+✓ Form validation
+✓ Professional loading states
+✓ FREE for up to 50 submissions per month
+
+=====================================================
+TROUBLESHOOTING:
+=====================================================
+- If form doesn't work: Make sure you replaced YOUR_FORM_ID
+- If emails don't arrive: Check spam folder
+- Need more submissions: Upgrade to Formspree paid plan (optional)
+
+For questions: Visit https://help.formspree.io/
